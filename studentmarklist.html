@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Mark Calculate</title>
+</head>
+<body>
+    <h2>Student Mark Calculate</h2>
+    <script>
+        let mark1 = parseInt(prompt("Enter the mark1: "));
+        let mark2 = parseInt(prompt("Enter the mark2: "));
+        let mark3 = parseInt(prompt("Enter the mark3: "));
+        let mark4 = parseInt(prompt("Enter the mark4: "));
+        let mark5 = parseInt(prompt("Enter the mark5: "));
+        let tot = mark1 + mark2 + mark3 + mark4 + mark5;
+        let avg = tot / 5;
+
+        if (mark1 > 35 && mark2 >= 35 && mark3 >= 35 && mark4 >= 35 && mark5 >= 35) {
+            document.write("Result: PASS<br>");
+        } else {
+            document.write("Result: FAIL<br>");
+        }
+
+        if (avg >= 90) {
+            document.write("Grade: Distinction<br>");
+        } else if (avg >= 80) {
+            document.write("Grade: First Class<br>");
+        } else if (avg >= 65) {
+            document.write("Grade: Second Class<br>");
+        } else if (avg >= 50) {
+            document.write("Grade: Third Class<br>");
+        } else if (avg >= 40) {
+            document.write("Grade: Fourth Class<br>");
+        } else {
+            document.write("Grade: Pass<br>");
+        }
+
+        document.write("Marks:<br>");
+        document.write("Mark1 = " + mark1 + "<br>");
+        document.write("Mark2 = " + mark2 + "<br>");
+        document.write("Mark3 = " + mark3 + "<br>");
+        document.write("Mark4 = " + mark4 + "<br>");
+        document.write("Mark5 = " + mark5 + "<br>");
+        document.write("Total = " + tot + "<br>");
+        document.write("Average = " + avg.toFixed(2) + "<br>");
+    </script>
+</body>
+</html>
+
+
+
+
+nbhhjmj               
